@@ -1,22 +1,22 @@
 {
   "username": "mithun50",
-  "generated_at": "2026-12-19T09:23:48Z",
+  "generated_at": "2026-12-20T09:31:35Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 3668,
-  "active_days": 355,
-  "avg_per_active_day": 10.3,
+  "total_contributions": 3673,
+  "active_days": 351,
+  "avg_per_active_day": 10.5,
   "current_streak": {
-    "length": 318,
+    "length": 319,
     "start": "2026-02-05",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "longest_streak": {
-    "length": 318,
+    "length": 319,
     "start": "2026-02-05",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "best_day": {
     "date": "2026-02-07",
@@ -25,11 +25,11 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 82
+      "total": 51
     },
     {
       "month": "2026-01",
-      "total": 351
+      "total": 350
     },
     {
       "month": "2026-02",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 274
+      "total": 311
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 3
-    },
-    {
-      "date": "2025-12-15",
-      "count": 9
-    },
-    {
-      "date": "2025-12-16",
-      "count": 5
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 3
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 11
-    },
     {
       "date": "2025-12-21",
       "count": 0
@@ -183,7 +155,7 @@
     },
     {
       "date": "2026-01-09",
-      "count": 19
+      "count": 18
     },
     {
       "date": "2026-01-10",
@@ -1551,14 +1523,18 @@
     },
     {
       "date": "2026-12-17",
-      "count": 12
+      "count": 16
     },
     {
       "date": "2026-12-18",
-      "count": 12
+      "count": 24
     },
     {
       "date": "2026-12-19",
+      "count": 21
+    },
+    {
+      "date": "2026-12-20",
       "count": 2
     }
   ]
